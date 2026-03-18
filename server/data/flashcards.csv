@@ -1,0 +1,10 @@
+deck,front,back
+JavaScript,What is a closure?,A function that captures variables from its enclosing scope
+JavaScript,What does === do?,Strict equality — checks both value and type without coercion
+JavaScript,What is the event loop?,A mechanism that handles async callbacks by processing a queue of tasks after the call stack is empty
+Python,What is a list comprehension?,A concise way to create lists using brackets with an expression and for clause
+Python,What are decorators?,Functions that modify the behavior of other functions using @syntax
+React,What is a hook?,A function that lets you use state and lifecycle features in functional components
+React,What is the virtual DOM?,A lightweight copy of the real DOM that React uses to batch and optimize updates
+Python,test,test123
+Java,What is Java?,Java is an language.
